@@ -1,6 +1,6 @@
 # DealerServicerSystem: Dealership Inventory & Photo-Servicing SaaS
 
-> 🔒 **Showcase repo.** This is a production system used by dealerships, so the source code is private. This page covers what I built and how it works. I'm happy to walk through the code in an interview.
+> 🔒 **Showcase repo.** This is a production system used by dealerships, so the source code is private. This page covers what I built and how it works.
 
 ## The problem
 Dealerships juggle inventory feeds, vehicle photos, and listing updates across several vendors. I worked with dealers for three years as a client solutions specialist and saw where that workflow breaks: slow photo turnaround, stale listings, and manual data entry.
