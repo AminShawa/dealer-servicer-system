@@ -1,24 +1,25 @@
-# DealerServicerSystem: Dealership Inventory & Photo-Servicing SaaS
+# DealerServicerSystem
 
-> 🔒 **Showcase repo.** This is a production system used by dealerships, so the source code is private. This page covers what I built and how it works.
+B2B platform for managing dealership vehicle inventory and the photo-servicing workflow.
 
-## The problem
-Dealerships juggle inventory feeds, vehicle photos, and listing updates across several vendors. I worked with dealers for three years as a client solutions specialist and saw where that workflow breaks: slow photo turnaround, stale listings, and manual data entry.
+**Status:** In use at 12 dealerships (~50 users)<br>
+**Source:** Private
 
-## What I built
-A B2B platform that manages vehicle inventory and the photo-servicing workflow end to end.
+## Overview
 
-- **Automated inventory ingest:** an SFTP feed-ingest pipeline pulls each dealer's inventory in on a schedule, with no manual uploads
-- **Photo-servicing workflow:** track every vehicle from "needs photos" to "listed"
-- **AI automation:** Claude API integration handles repetitive listing and servicing tasks
-- **Multi-dealer, role-based access** for dealership staff and service teams
+Dealerships manage inventory feeds, vehicle photography, and listing updates across several vendors. This platform brings inventory and the photo-servicing workflow into one system and automates the data entry between them. The design draws on three years of working with dealerships in a client solutions role.
 
-## Impact
-- **Live at 12 dealerships**
-- **~50 active users**
+## Features
+
+- **Inventory ingestion:** scheduled SFTP feed ingestion with field mapping and VIN validation
+- **Photo-servicing workflow:** status tracking for each vehicle from "needs photos" to "listed"
+- **AI automation:** Claude API integration for repetitive listing and servicing tasks
+- **Access control:** multi-dealer accounts with role-based access for dealership staff and service teams
 
 ## Tech
-Python · Django · Django REST Framework · React (Vite) · Claude API · SFTP
+
+Python, Django, Django REST Framework, React (Vite), Claude API, SFTP (paramiko)
 
 ## Screenshots
-_Coming soon._
+
+To be added.
